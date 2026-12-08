@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>Test pour mindomo</title>
+  </head>
+  <body>
+    <outline text="Test pour mindomo">
+      <outline text="TACHE 1 — Trouvé [#35]" />
+      <outline text="Sujet principal2 — Départ [#37]" />
+      <outline text="Sujet principal — Départ [#36]" />
+    </outline>
+  </body>
+</opml>
